@@ -1,7 +1,5 @@
 # survtransformer
 
-Status: this first commit holds only this README. The code and the synthetic data follow in the next commit.
-
 Predict when customers of a private vaccination provider come back and which doses they take, then add the
 predictions up to weekly demand. Two models are compared: a discrete-time hazard model and CQ-SurvFormer, a
 survival transformer that gets one query for each candidate disease, with a GRU encoder as a second variant.
