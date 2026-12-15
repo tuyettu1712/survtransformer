@@ -18,7 +18,7 @@ evaluation (metrics, chained steps and Monte Carlo weekly demand). Add `--regene
 first. The run folders go to `../experiments/results/`; the baseline script names its folders by the date, so the
 pipeline runs once a day unless those folders are moved away.
 
-Data files live in `../data/`, outside this repository, and are never committed. This includes the
-synthetic tables: only their seeded generator (`src/schedpred/synth.py`) is committed, and the command
-above rebuilds the same tables. Reports that show numbers and notebooks saved with outputs are never
-committed either.
+This repository includes the synthetic tables in `../data/synthetic/` (made by the seeded generator
+`src/schedpred/synth.py`; the command above rebuilds the same tables) and the result notebooks in `notebooks/`,
+saved with their outputs on these tables. Every number in them comes from the synthetic data. Real data is
+never included.
